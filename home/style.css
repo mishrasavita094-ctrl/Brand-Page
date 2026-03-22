@@ -1,0 +1,123 @@
+:root {
+    --primary: #0F172A;
+    --secondary: #1E293B;
+    --accent: #38BDF8;
+    --text: #F1F5F9;
+    --button: #22C55E;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--primary);
+    color: var(--text);
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--secondary);
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+}
+
+nav a {
+    color: var(--text);
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.menu {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(to right, #0F172A, #1E293B);
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+button {
+    padding: 12px 25px;
+    background: var(--button);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--accent);
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--secondary);
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: var(--accent);
+    color: black;
+}
+
+/* FORM */
+input, textarea {
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: var(--secondary);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
